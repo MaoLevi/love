@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8e7ea" />
+    <title>איגרת אהבה</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene" id="scene">
+      <div class="stars" aria-hidden="true"></div>
+
+      <section class="intro" id="intro" aria-label="פתח את המכתב">
+        <p class="eyebrow">יש לי משהו קטן בשבילך</p>
+        <button class="envelope-wrap" id="envelopeButton" type="button" aria-label="פתח את המעטפה">
+          <span class="shadow"></span>
+          <span class="envelope">
+            <span class="letter" aria-hidden="true">
+              <span class="letter-flower">♡</span>
+            </span>
+            <span class="pocket"></span>
+            <span class="flap"></span>
+            <span class="seal" aria-hidden="true">
+              <span>♡</span>
+            </span>
+          </span>
+        </button>
+        <button class="open-button" id="openButton" type="button">
+          <span>לפתוח את המעטפה</span>
+          <span class="button-heart" aria-hidden="true">♥</span>
+        </button>
+      </section>
+
+      <section class="love-card" id="loveCard" aria-hidden="true">
+        <div class="card-top">
+          <span class="small-heart">♥</span>
+          <span class="date">יום אחד ועוד אחד</span>
+          <span class="small-heart">♥</span>
+        </div>
+        <div class="card-content">
+          <p class="to">לאשת הלב שלי</p>
+          <h1>את הבית שלי.</h1>
+          <p class="message">
+            בכל יום איתך אני מתאהב מחדש —<br />
+            בחיוך שלך, בלבד איתך, ובכל הדרך הקטנה שהזמן מזמן אותנו לחיות יחד.
+          </p>
+          <p class="signature">ואהב אותך, תמיד</p>
+          <div class="promise">
+            <span aria-hidden="true">∞</span>
+            <p>את ואני</p>
+          </div>
+        </div>
+        <button class="again-button" id="againButton" type="button">לסגור ולפתוח שוב</button>
+      </section>
+
+      <div class="hearts" id="hearts" aria-hidden="true"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

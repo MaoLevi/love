@@ -1,0 +1,9 @@
+{
+  "name": "love-envelope",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "python -m http.server 5500",
+    "dev": "python -m http.server 5500"
+  }
+}
